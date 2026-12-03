@@ -214,8 +214,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <a href="#research" data-i18n="nav.research">Research</a>
       <a href="#teaching" data-i18n="nav.teaching">Teaching</a>
       <a href="#education" data-i18n="nav.education">Education</a>
-      <a href="#activities" data-i18n="nav.activities">Activities</a>
-      <a href="#skills" data-i18n="nav.skills">Skills</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="seg" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
@@ -312,14 +310,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           </ul>
         </div>
 
-        <div class="group">
-          <span class="mono-label" data-i18n="research.talksLabel">Presentations</span>
-          <ol class="rows">
-            <li class="row"><span class="when">2026</span><div><p class="what">Household Decarbonisation Workshop with CBS Data</p><p class="sub">Utrecht University School of Economics, Utrecht</p></div></li>
-            <li class="row"><span class="when">2026</span><div><p class="what"><span data-i18n="talk.proposal">PhD proposal seminar</span><span class="tag quiet" data-i18n="tag.internal">Internal</span></p><p class="sub" data-i18n="place.pbl">PBL Netherlands Environmental Assessment Agency, The Hague</p></div></li>
-            <li class="row"><span class="when">2025</span><div><p class="what"><span data-i18n="talk.lunch">Lunch lecture</span><span class="tag quiet" data-i18n="tag.internal">Internal</span></p><p class="sub" data-i18n="place.pbl">PBL Netherlands Environmental Assessment Agency, The Hague</p></div></li>
-          </ol>
-        </div>
       </div>
     </section>
 
@@ -384,54 +374,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
             </div>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ACTIVITIES -->
-    <section class="block" id="activities" aria-labelledby="h-activities">
-      <h2 id="h-activities" data-i18n="act.title">Awards and activities</h2>
-      <div class="block-body">
-        <div class="group">
-          <span class="mono-label" data-i18n="act.awardsLabel">Awards and funding</span>
-          <ol class="rows">
-            <li class="row"><span class="when">2024–25</span><div><p class="what" data-i18n="act.fellowship">PhD Track Fellowship</p><p class="sub" data-i18n="act.fellowshipSub">Funding awarded by the Barcelona School of Economics to top students in the Master in Economic Analysis</p></div></li>
-            <li class="row"><span class="when">2023</span><div><p class="what" data-i18n="act.top10">Top 10 academic record award</p><p class="sub" data-i18n="act.top10Sub">Bachelor's degree in Economics, Universitat Pompeu Fabra, class of 2022–23</p></div></li>
-          </ol>
-        </div>
-        <div class="group">
-          <span class="mono-label" data-i18n="act.orgLabel">Service</span>
-          <ol class="rows">
-            <li class="row"><span class="when">2026</span><div><p class="what" data-i18n="act.org">Organiser, Household Decarbonisation Workshop with CBS Data</p><p class="sub">Utrecht University</p></div></li>
-          </ol>
-        </div>
-        <div class="group">
-          <span class="mono-label" data-i18n="act.trainingLabel">Additional training</span>
-          <ol class="rows">
-            <li class="row"><span class="when">15 h</span><div><p class="what">Start to Teach</p><p class="sub">Utrecht University</p></div></li>
-            <li class="row"><span class="when">4 h</span><div><p class="what" data-i18n="act.ai">AI Literacy Workshop</p><p class="sub">Utrecht University</p></div></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="block" id="skills" aria-labelledby="h-skills">
-      <h2 id="h-skills" data-i18n="skills.title">Skills</h2>
-      <div class="block-body">
-        <div class="skill-cols">
-          <div class="group">
-            <span class="mono-label" data-i18n="skills.langLabel">Languages</span>
-            <ul class="skill-list" id="langs"></ul>
-          </div>
-          <div class="group">
-            <span class="mono-label" data-i18n="skills.codeLabel">Software and programming</span>
-            <ul class="skill-list" id="code"></ul>
-          </div>
-        </div>
-        <div class="group">
-          <span class="mono-label" data-i18n="skills.beyondLabel">Beyond research</span>
-          <p data-i18n="skills.interests">Ceramics, baking, reading and crafts.</p>
-        </div>
       </div>
     </section>
 
@@ -603,14 +545,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
   var citeOpen = false, refsOpen = false, absOpen = false, fmt = "apa";
 
-  function renderSkills(){
-    document.getElementById("langs").innerHTML = LANGS.map(function(l){
-      return '<li><span class="nm">' + t(l.k) + '</span><span class="lv">' + t(l.label) + '</span></li>';
-    }).join("");
-    document.getElementById("code").innerHTML = CODE.map(function(c){
-      return '<li><span class="nm">' + c.n + '</span><span class="lv">' + t(PLV[c.lvl]) + '</span></li>';
-    }).join("");
-  }
 
   function applyText(){
     document.documentElement.lang = lang;
@@ -621,7 +555,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     document.querySelector("#cite-toggle span").textContent = citeOpen ? t("btn.citeHide") : t("btn.cite");
     document.querySelector("#refs-toggle span").textContent = refsOpen ? t("btn.refsHide") : t("btn.refsShow");
     document.querySelector("#abs-toggle span").textContent = absOpen ? t("btn.abstractHide") : t("btn.abstract");
-    renderSkills();
   }
 
   /* Segmented control indicator via clip-path */
