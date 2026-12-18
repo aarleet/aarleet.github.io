@@ -83,6 +83,8 @@ main.swapping{opacity:.35;filter:blur(2px)}
 .eyebrow{font:500 .75rem/1.4 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
 h1{font-family:var(--font-display);font-weight:400;font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 20px;text-wrap:balance}
 .lede{font-size:1.125rem;max-width:62ch;margin:0 0 22px}
+.supervisors{margin:0 0 22px;max-width:62ch;font-size:.9375rem;color:var(--muted)}
+.supervisors .mono-label{display:block;margin-bottom:4px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
 .chip{font-size:.8125rem;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--surface)}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
@@ -236,6 +238,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <p class="eyebrow rise" style="animation-delay:40ms" data-i18n="hero.eyebrow">PhD Candidate · Economics</p>
         <h1 id="name" class="rise" style="animation-delay:80ms">Arlet Vila-Bagaria</h1>
         <p class="lede rise" style="animation-delay:120ms" data-i18n="hero.lede"></p>
+        <p class="supervisors rise" style="animation-delay:140ms"><span class="mono-label" data-i18n="hero.supervisors">Supervisors</span> <a href="https://sites.google.com/site/bijgaart/" target="_blank" rel="noopener">Dr. Inge van den Bijgaart</a> · <a href="https://sites.google.com/site/uzierahn" target="_blank" rel="noopener">Prof. dr. Ulrich Zierahn-Weilage</a> · <a href="https://www.pbl.nl/over-het-pbl/medewerkers/jetske-bouma" target="_blank" rel="noopener">Dr. Jetske Bouma</a></p>
         <ul class="meta rise" style="animation-delay:160ms">
           <li class="chip" data-i18n="chip.env">Environmental economics</li>
           <li class="chip" data-i18n="chip.micro">Applied microeconometrics</li>
@@ -318,7 +321,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <h2 id="h-teaching" data-i18n="teaching.title">Teaching</h2>
       <div class="block-body">
         <ol class="rows">
-          <li class="row"><span class="when">2026–27</span><div><p class="what"><span data-i18n="teaching.eep">Environmental Economics and Policy</span><span class="tag" data-i18n="tag.master">Master</span><span class="tag quiet" data-i18n="tag.scheduled">Scheduled</span></p><p class="sub" data-i18n="teaching.tutor">Tutorial teacher · Utrecht University</p></div></li>
+          <li class="row"><span class="when">2026–27</span><div><p class="what"><span data-i18n="teaching.eep">Environmental Economics and Policy</span><span class="tag" data-i18n="tag.master">Master</span><span class="tag quiet" data-i18n="tag.scheduled">Scheduled</span></p><p class="sub" data-i18n="teaching.seminar">Seminar teacher · Utrecht University</p></div></li>
           <li class="row"><span class="when">2026–27</span><div><p class="what"><span data-i18n="teaching.thesis">Thesis supervision</span><span class="tag" data-i18n="tag.bachelor">Bachelor</span><span class="tag quiet" data-i18n="tag.scheduled">Scheduled</span></p><p class="sub">Utrecht University</p></div></li>
           <li class="row"><span class="when">2025–26</span><div><p class="what"><span data-i18n="teaching.metrics">Econometrics</span><span class="tag" data-i18n="tag.bachelor">Bachelor</span></p><p class="sub" data-i18n="teaching.tutor">Tutorial teacher · Utrecht University</p></div></li>
         </ol>
@@ -338,7 +341,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
               <ul class="facts"><li class="fact" data-i18n="edu.expected">Expected 2029</li><li class="fact">Utrecht, NL</li></ul>
               <details class="more">
                 <summary><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m6 3.5 4.5 4.5L6 12.5"/></svg><span data-i18n="edu.advisors">Advisors</span></summary>
-                <div class="more-body"><p>Dr. Inge van den Bijgaart · Prof. dr. Ulrich Zierahn-Weilage · Dr. Jetske Bouma</p></div>
+                <div class="more-body"><p><a href="https://sites.google.com/site/bijgaart/" target="_blank" rel="noopener">Dr. Inge van den Bijgaart</a> · <a href="https://sites.google.com/site/uzierahn" target="_blank" rel="noopener">Prof. dr. Ulrich Zierahn-Weilage</a> · <a href="https://www.pbl.nl/over-het-pbl/medewerkers/jetske-bouma" target="_blank" rel="noopener">Dr. Jetske Bouma</a></p></div>
               </details>
             </div>
           </li>
@@ -426,8 +429,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     en:{
       "lang.label":"Language",
       "nav.about":"About","nav.research":"Research","nav.teaching":"Teaching","nav.education":"Education","nav.activities":"Activities","nav.skills":"Skills","nav.contact":"Contact",
-      "hero.eyebrow":"PhD Candidate · Economics",
-      "hero.lede":"I am a PhD candidate at the Utrecht University School of Economics, jointly with the Netherlands Environmental Assessment Agency (PBL). My research focuses on quantifying the effectiveness of climate policy packages in driving the transition to a net-zero economy. The goal of my work is to contribute to a better understanding of climate policymaking and to generate insights that directly inform the design of future climate policy packages.",
+      "hero.eyebrow":"PhD Candidate · Economics","hero.supervisors":"Supervisors",
+      "hero.lede":"I am a PhD candidate at Utrecht University’s School of Economics, in collaboration with the Netherlands Environmental Assessment Agency (PBL). My research evaluates how climate policy packages drive the transition to a net-zero economy, aiming to inform the design of effective future climate policies.",
       "chip.env":"Environmental economics","chip.micro":"Applied microeconometrics","chip.empirical":"Empirical economic analysis","chip.policy":"Policy evaluation",
       "btn.copyEmail":"Copy email","btn.cv":"Download CV","btn.staff":"Utrecht University profile","btn.readPdf":"Read the paper (PDF)","btn.cite":"Cite","btn.citeHide":"Hide citation","btn.copyRef":"Copy citation","btn.copy":"Copy","btn.refsShow":"Show references","btn.refsHide":"Hide references",
       "research.title":"Research",      "research.wpLabel":"Working paper","research.wipLabel":"Work in progress","wip.with":"with",
@@ -436,7 +439,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       "paper.keywords":"Keywords: carbon markets · climate policy · difference-in-differences · EU Emissions Trading System",
       "tag.internal":"Internal","tag.scheduled":"Scheduled","research.talksLabel":"Presentations",
       "talk.proposal":"PhD proposal seminar","talk.lunch":"Lunch lecture","place.pbl":"PBL Netherlands Environmental Assessment Agency, The Hague",
-      "teaching.title":"Teaching","teaching.eep":"Environmental Economics and Policy","teaching.thesis":"Thesis supervision","teaching.metrics":"Econometrics","teaching.tutor":"Tutorial teacher · Utrecht University",
+      "teaching.title":"Teaching","teaching.eep":"Environmental Economics and Policy","teaching.thesis":"Thesis supervision","teaching.metrics":"Econometrics","teaching.tutor":"Tutorial teacher · Utrecht University","teaching.seminar":"Seminar teacher · Utrecht University",
       "tag.master":"Master","tag.bachelor":"Bachelor",
       "edu.title":"Education","edu.phd":"PhD in Economics","edu.expected":"Expected 2029","edu.advisors":"Advisors",
       "edu.mres":"MRes IDEA, Master of Research in Economic Analysis","edu.thesisToggle":"Master thesis","edu.supervisor":"Supervisor",
@@ -458,8 +461,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     nl:{
       "lang.label":"Taal",
       "nav.about":"Over mij","nav.research":"Onderzoek","nav.teaching":"Onderwijs","nav.education":"Opleiding","nav.activities":"Activiteiten","nav.skills":"Vaardigheden","nav.contact":"Contact",
-      "hero.eyebrow":"Promovendus · Economie",
-      "hero.lede":"Ik ben promovendus aan de Utrecht University School of Economics, in samenwerking met het Planbureau voor de Leefomgeving (PBL). Mijn onderzoek richt zich op het kwantificeren van de effectiviteit van klimaatbeleidspakketten bij het aandrijven van de transitie naar een netto-nul-economie. Met mijn werk wil ik bijdragen aan een beter begrip van klimaatbeleid en inzichten opleveren die direct van nut zijn bij het ontwerp van toekomstige klimaatbeleidspakketten.",
+      "hero.eyebrow":"Promovendus · Economie","hero.supervisors":"Begeleiders",
+      "hero.lede":"Ik ben promovendus aan de Utrecht University School of Economics, in samenwerking met het Planbureau voor de Leefomgeving (PBL). Mijn onderzoek evalueert hoe klimaatbeleidspakketten de transitie naar een netto-nul-economie aandrijven, met als doel bij te dragen aan het ontwerp van effectief toekomstig klimaatbeleid.",
       "chip.env":"Milieueconomie","chip.micro":"Toegepaste micro-econometrie","chip.empirical":"Empirische economische analyse","chip.policy":"Beleidsevaluatie",
       "btn.copyEmail":"E-mailadres kopiëren","btn.cv":"CV downloaden","btn.staff":"Profiel Universiteit Utrecht","btn.readPdf":"Lees het paper (PDF)","btn.cite":"Citeren","btn.citeHide":"Citatie verbergen","btn.copyRef":"Citatie kopiëren","btn.copy":"Kopiëren","btn.refsShow":"Referenties tonen","btn.refsHide":"Referenties verbergen",
       "research.title":"Onderzoek",      "research.wpLabel":"Working paper","research.wipLabel":"Lopend onderzoek","wip.with":"met",
@@ -468,7 +471,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       "paper.keywords":"Trefwoorden: koolstofmarkten · klimaatbeleid · difference-in-differences · EU-emissiehandelssysteem",
       "tag.internal":"Intern","tag.scheduled":"Gepland","research.talksLabel":"Presentaties",
       "talk.proposal":"Seminar promotievoorstel","talk.lunch":"Lunchlezing","place.pbl":"Planbureau voor de Leefomgeving (PBL), Den Haag",
-      "teaching.title":"Onderwijs","teaching.eep":"Environmental Economics and Policy","teaching.thesis":"Scriptiebegeleiding","teaching.metrics":"Econometrie","teaching.tutor":"Werkgroepdocent · Universiteit Utrecht",
+      "teaching.title":"Onderwijs","teaching.eep":"Environmental Economics and Policy","teaching.thesis":"Scriptiebegeleiding","teaching.metrics":"Econometrie","teaching.tutor":"Werkgroepdocent · Universiteit Utrecht","teaching.seminar":"Seminardocent · Universiteit Utrecht",
       "tag.master":"Master","tag.bachelor":"Bachelor",
       "edu.title":"Opleiding","edu.phd":"Promotie in de Economie","edu.expected":"Verwacht 2029","edu.advisors":"Begeleiders",
       "edu.mres":"MRes IDEA, Research Master in Economische Analyse","edu.thesisToggle":"Masterscriptie","edu.supervisor":"Begeleider",
@@ -490,8 +493,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     ca:{
       "lang.label":"Idioma",
       "nav.about":"Sobre mi","nav.research":"Recerca","nav.teaching":"Docència","nav.education":"Formació","nav.activities":"Activitats","nav.skills":"Competències","nav.contact":"Contacte",
-      "hero.eyebrow":"Doctoranda · Economia",
-      "hero.lede":"Soc doctoranda a la Utrecht University School of Economics, conjuntament amb l\'Agència Neerlandesa d\'Avaluació Ambiental (PBL). La meva recerca se centra a quantificar l\'efectivitat dels paquets de política climàtica per impulsar la transició cap a una economia de zero emissions netes. L\'objectiu del meu treball és contribuir a entendre millor la presa de decisions en política climàtica i generar coneixement que serveixi directament per dissenyar futurs paquets de política climàtica.",
+      "hero.eyebrow":"Doctoranda · Economia","hero.supervisors":"Direcció de tesi",
+      "hero.lede":"Soc doctoranda a la Utrecht University School of Economics, en col·laboració amb l\'Agència Neerlandesa d\'Avaluació Ambiental (PBL). La meva recerca avalua com els paquets de política climàtica impulsen la transició cap a una economia de zero emissions netes, amb l\'objectiu de contribuir al disseny de polítiques climàtiques futures efectives.",
       "chip.env":"Economia ambiental","chip.micro":"Microeconometria aplicada","chip.empirical":"Anàlisi econòmica empírica","chip.policy":"Avaluació de polítiques",
       "btn.copyEmail":"Copia el correu","btn.cv":"Descarrega el CV","btn.staff":"Perfil a la Universitat d'Utrecht","btn.readPdf":"Llegeix l'article (PDF)","btn.cite":"Cita","btn.citeHide":"Amaga la cita","btn.copyRef":"Copia la cita","btn.copy":"Copia","btn.refsShow":"Mostra les referències","btn.refsHide":"Amaga les referències",
       "research.title":"Recerca",      "research.wpLabel":"Document de treball","research.wipLabel":"Recerca en curs","wip.with":"amb",
@@ -500,7 +503,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       "paper.keywords":"Paraules clau: mercats de carboni · política climàtica · diferències en diferències · Sistema de Comerç d'Emissions de la UE",
       "tag.internal":"Intern","tag.scheduled":"Previst","research.talksLabel":"Presentacions",
       "talk.proposal":"Seminari de proposta de tesi","talk.lunch":"Conferència de migdia","place.pbl":"Agència Neerlandesa d'Avaluació Ambiental (PBL), la Haia",
-      "teaching.title":"Docència","teaching.eep":"Environmental Economics and Policy","teaching.thesis":"Direcció de treballs de fi de grau","teaching.metrics":"Econometria","teaching.tutor":"Professora de seminaris · Universitat d'Utrecht",
+      "teaching.title":"Docència","teaching.eep":"Environmental Economics and Policy","teaching.thesis":"Direcció de treballs de fi de grau","teaching.metrics":"Econometria","teaching.tutor":"Professora de tutories · Universitat d'Utrecht","teaching.seminar":"Professora de seminaris · Universitat d'Utrecht",
       "tag.master":"Màster","tag.bachelor":"Grau",
       "edu.title":"Formació","edu.phd":"Doctorat en Economia","edu.expected":"Previst el 2029","edu.advisors":"Direcció",
       "edu.mres":"MRes IDEA, Màster de Recerca en Anàlisi Econòmica","edu.thesisToggle":"Treball de fi de màster","edu.supervisor":"Director",
